@@ -3,7 +3,18 @@
 
 import os
 
-ENTRY = 'Name: Last Train Home\nHook: You are the night conductor of a train that only stops at stations that no longer exist, and every passenger is trying to get somewhere they missed.\nCore loop: In the first 30 seconds you punch tickets, choose which ghost station to brake for, and trade memories with passengers to earn coal.\nWhy replay: Each run the route, passengers and their unfinished business reshuffle, and the stations you skip change who is waiting at the end of the line.'
+ENTRY = (
+    "Name: Last Train Home\n"
+    "Hook: You are the night conductor of a train that only stops at "
+    "stations that no longer exist, and every passenger is trying to "
+    "get somewhere they missed.\n"
+    "Core loop: In the first 30 seconds you punch tickets, choose which "
+    "ghost station to brake for, and trade memories with passengers to "
+    "earn coal.\n"
+    "Why replay: Each run the route, passengers and their unfinished "
+    "business reshuffle, and every station you skip changes who is "
+    "waiting for you at the end of the line."
+)
 
 
 def main() -> None:
